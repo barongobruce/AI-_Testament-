@@ -303,3 +303,9 @@ grid-template-columns:1fr;
     height:22px;
   }
 }
+
+.social-links img {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
