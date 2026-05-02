@@ -309,3 +309,58 @@ grid-template-columns:1fr;
   height: 30px;
   object-fit: contain;
 }
+
+/* ==================== IMPROVED MOBILE FIX ==================== */
+
+@media (max-width: 768px) {
+    .hero {
+        min-height: 100vh;
+        padding: 100px 20px 60px;   /* More top space for header */
+        text-align: center;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;   /* Force single column on phones */
+        gap: 25px;
+        padding: 0 10px;
+        max-width: 100%;
+    }
+
+    .course-card {
+        padding: 25px 20px;
+        margin: 0 auto;
+        max-width: 380px;             /* Nice centered width */
+    }
+
+    .course-card h3 {
+        font-size: 1.4rem;
+    }
+
+    .course-card ul {
+        font-size: 15px;
+    }
+
+    .price {
+        font-size: 32px;
+        margin-top: 20px;
+    }
+
+    .section-title {
+        font-size: 32px;
+        margin-bottom: 40px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero {
+        padding: 90px 15px 50px;
+    }
+    
+    .top-header {
+        padding: 15px 20px;
+    }
+    
+    .brand {
+        font-size: 22px;
+    }
+}
